@@ -2,4 +2,4 @@
 # [Communication](https://github.com/hotosm/tm-admin/blob/main/docs/communication.md)
 # [Configuring](https://github.com/hotosm/tm-admin/blob/main/docs/configuring.md)
 # [Data Flow](https://github.com/hotosm/tm-admin/blob/main/docs/dataflow.md)
-# Building TM-Admin](https://github.com/hotosm/tm-admin/blob/main/docs/build.md)
+# [Building TM-Admin](https://github.com/hotosm/tm-admin/blob/main/docs/build.md)
