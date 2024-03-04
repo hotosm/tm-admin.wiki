@@ -76,7 +76,10 @@ cases must support the asyncio API used in the rest of the code.
 
 Each table directory contains an *api.py* files, which is support code
 for a website backend. This lets the queries used to support the front
-end share code with the testsuite.
+end share code with the testsuite. Any function that simply returns
+data from a query, can be implemented in the calling code. More
+complex queries that may involve multiple tables, or actions based on
+the data are in the *api.py*
 
 The primary generated python files contain a class that uses a
 dictionary to mirror the table schema. Each key in the class maps to a
@@ -100,3 +103,4 @@ functions, as well as data returned from functions. For example:
                         mapping_level='BEGINNER')
     # returns True or False
     result = await projects.insertRecords([pt])
+
